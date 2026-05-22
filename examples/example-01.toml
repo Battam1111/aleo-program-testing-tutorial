@@ -1,0 +1,2 @@
+[dependencies]
+snarkvm = "major.minor.patch"
